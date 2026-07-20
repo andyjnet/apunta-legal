@@ -1,6 +1,35 @@
+# Apunta
+
+Herramienta de estudio no oficial para preparar la prueba teórica de conocimientos legales y reglamentarios para la inscripción de armas de fuego de la Dirección General de Movilización Nacional (DGMN) de Chile.
+
+## Descargar la aplicación
+
+<div class="stores">
+  <div class="store">
+    <a href="https://play.google.com/store/apps/details?id=com.chileguns.apunta">Descargar en Google Play</a>
+    <img src="assets/qr-google-play.svg" alt="Código QR para descargar Apunta en Google Play" width="160" height="160">
+    <span>Android — Google Play</span>
+  </div>
+  <div class="store">
+    <a href="https://apps.apple.com/us/app/apunta/id6786089393">Descargar en la App Store</a>
+    <img src="assets/qr-app-store.svg" alt="Código QR para descargar Apunta en la App Store" width="160" height="160">
+    <span>iPhone — App Store</span>
+  </div>
+</div>
+
+<style>
+.stores { display: flex; flex-wrap: wrap; gap: 2rem; margin: 1rem 0 2rem; }
+.stores .store { display: flex; flex-direction: column; align-items: center; text-align: center; gap: .5rem; }
+.stores .store img { width: 160px; height: 160px; background: #fff; padding: 8px; border: 1px solid #e0e0e0; border-radius: 8px; }
+.stores .store a { font-weight: 600; }
+.stores .store span { font-size: .9rem; color: #666; }
+</style>
+
+---
+
 # Política de Privacidad — Apunta
 
-**Última actualización:** 30 de junio de 2026
+**Última actualización:** 20 de julio de 2026
 
 Esta política describe cómo la aplicación "Apunta" (en adelante, "la aplicación") maneja la información del usuario. La aplicación es una herramienta de estudio no oficial para preparar la prueba teórica de conocimientos legales y reglamentarios para la inscripción de armas de fuego de la Dirección General de Movilización Nacional (DGMN) de Chile.
 
